@@ -2,6 +2,18 @@
 
 A simple UVM verification environment in SystemVerilog to test a positive-edge triggered D Flip-Flop (dff_rtl).
 
+## D Flip-Flop Working
+
+A positive-edge-triggered D flip-flop is a sequential storage element that captures the logic value on input `D` at the rising edge of the clock (`posedge clk`) and holds that value at output `Q` until the next rising clock edge. Between clock edges, changes on `D` do not affect `Q`, making it the basic building block for registers and synchronous pipelines.
+
+![D Flip-Flop Diagram](D_flip-flop.png)
+
+## Testbench Architecture
+
+A flow diagram of the UVM testbench—showing how transactions move from the sequence and driver through the virtual interface to the DUT, and back through the monitor and scoreboard—is included below:
+
+![UVM Testbench Flow Diagram](flowdiagram.png)
+
 **Files**
 
 dut.sv - D Flip-Flop RTL module (clk, d, q)
